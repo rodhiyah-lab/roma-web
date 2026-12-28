@@ -3,7 +3,7 @@
    ROMA AI COMPANION
    APPLICATION + GEMINI CHAT
 ========================================== */
-	const SUPABASE_URL = "https://cniwsptpyyhlaybgkypw.supabase.co/rest/v1/";
+	const SUPABASE_URL = "https://cniwsptpyyhlaybgkypw.supabase.co/";
 	const SUPABASE_ANON_KEY = "sb_publishable_Yn2bsOOsuAwo7XjRM0TDGw_4QuMYGMk"; 
 
 document.addEventListener("DOMContentLoaded", () => {
