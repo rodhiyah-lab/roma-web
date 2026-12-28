@@ -142,13 +142,20 @@ document.addEventListener("DOMContentLoaded", () => {
     command: expression
   })
 })
-  .then(response => {
-    if (!response.ok) {
-      throw new Error("Gagal menyimpan perintah ke Supabase");
-    }
+  .then(async response => {
+  const detail = await response.text();
 
-    console.log("Perintah berhasil dikirim:", expression);
-  })
+  console.log("Status Supabase:", response.status);
+  console.log("Respons Supabase:", detail);
+
+  if (!response.ok) {
+    throw new Error(
+      "Gagal menyimpan perintah ke Supabase: " + detail
+    );
+  }
+
+  console.log("Perintah berhasil dikirim:", expression);
+})
   .catch(error => {
     console.error("Supabase error:", error);
   });
