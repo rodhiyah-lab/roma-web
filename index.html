@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f8fc">
+
+  <title>R.O.M.A - AI Companion</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="brand">
+        <div class="brand-icon">R0</div>
+        <div>
+          <h1>R.O.M.A</h1>
+          <p>AI Companion</p>
+        </div>
+      </div>
+
+      <nav class="navigation">
+        <a href="#" class="nav-item active">⌂ Dashboard</a>
+        <a href="#" class="nav-item">☏ Conversation</a>
+        <a href="#" class="nav-item">◈ Device Control</a>
+        <a href="#" class="nav-item">⚙ Settings</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="connection-indicator">
+          <span class="status-dot"></span>
+          <div>
+            <strong>R.O.M.A Online</strong>
+            <small>Device connected</small>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+      <!-- TOP BAR -->
+      <header class="topbar">
+        <div>
+          <h2>Dashboard</h2>
+          <p>Selamat datang kembali!</p>
+        </div>
+
+        <div class="topbar-status">
+          <span class="status-dot"></span>
+          Connected
+        </div>
+      </header>
+
+
+      <!-- CONTENT GRID -->
+      <div class="dashboard-grid">
+
+        <!-- ROBOT COMPANION -->
+        <section class="companion-card">
+
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">YOUR AI COMPANION</span>
+              <h2>I'am R.O.M.A, Rodhiyah's Optimized Machine Assistant</h2>
+              <p>Senang bisa menemanimu hari ini.</p>
+            </div>
+
+            <span class="online-badge">● Online</span>
+          </div>
+
+          <div class="robot-display">
+
+            <div class="robot-face">
+
+              <div class="robot-eyes">
+                <div class="robot-eye"></div>
+                <div class="robot-eye"></div>
+              </div>
+
+            </div>
+
+            <div class="robot-caption">
+              <span class="caption-dot"></span>
+              R.O.M.A sedang menunggumu
+            </div>
+
+          </div>
+
+          <div class="companion-footer">
+            <div>
+              <small>Current expression</small>
+              <strong id="current-expression">Waiting</strong>
+            </div>
+
+            <div class="device-indicator">
+              OLED Active
+            </div>
+          </div>
+
+        </section>
+
+
+        <!-- DEVICE STATUS -->
+        <section class="device-card">
+
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">DEVICE INFORMATION</span>
+              <h2>Status Perangkat</h2>
+            </div>
+          </div>
+
+          <div class="device-list">
+
+            <div class="device-item">
+              <div class="device-icon">⌁</div>
+              <div class="device-info">
+                <strong>Wi-Fi</strong>
+                <small>Network connection</small>
+              </div>
+              <span class="device-status">Online</span>
+            </div>
+
+            <div class="device-item">
+              <div class="device-icon">▣</div>
+              <div class="device-info">
+                <strong>OLED Display</strong>
+                <small>128 × 64 pixels</small>
+              </div>
+              <span class="device-status">Active</span>
+            </div>
+
+            <div class="device-item">
+              <div class="device-icon">◉</div>
+              <div class="device-info">
+                <strong>Touch Sensor</strong>
+                <small>TTP223 sensor</small>
+              </div>
+              <span class="device-status">Ready</span>
+            </div>
+
+          </div>
+
+        </section>
+
+
+        <!-- EXPRESSION CONTROL -->
+        <section class="control-card">
+
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">INTERACTION</span>
+              <h2>Kontrol Ekspresi</h2>
+              <p>Pilih ekspresi untuk R.O.M.A.</p>
+            </div>
+          </div>
+
+          <div class="expression-grid">
+
+            <button class="expression-button"
+              data-expression="happy">
+              <span class="expression-icon">😊</span>
+              <span>Happy</span>
+            </button>
+
+            <button class="expression-button"
+              data-expression="surprise">
+              <span class="expression-icon">😮</span>
+              <span>Surprise</span>
+            </button>
+
+            <button class="expression-button"
+              data-expression="sleep">
+              <span class="expression-icon">😴</span>
+              <span>Sleep</span>
+            </button>
+
+            <button class="expression-button"
+              data-expression="sad">
+              <span class="expression-icon">😢</span>
+              <span>Sad</span>
+            </button>
+
+            <button class="expression-button"
+              data-expression="angry">
+              <span class="expression-icon">😠</span>
+              <span>Angry</span>
+            </button>
+
+            <button class="expression-button"
+              data-expression="waiting">
+              <span class="expression-icon">👀</span>
+              <span>Waiting</span>
+            </button>
+
+          </div>
+
+        </section>
+
+
+
+<!-- CHAT AREA -->
+<section class="chat-card">
+
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">LET'S TALK</span>
+      <h2>Conversation</h2>
+      <p>Mulai percakapan dengan R.O.M.A.</p>
+    </div>
+  </div>
+
+  <div class="chat-content" id="chat-messages">
+
+    <div class="roma-message">
+      <div class="message-avatar">R</div>
+      <div class="message-bubble">
+        Halo! Ada yang bisa saya bantu hari ini?
+      </div>
+    </div>
+
+  </div>
+
+  <div class="chat-input">
+
+    <input
+      type="text"
+      id="message-input"
+      placeholder="Tulis pesan untuk R.O.M.A..."
+      autocomplete="off"
+    >
+
+    <button type="button" id="send-button">
+      ➤
+    </button>
+
+  </div>
+
+  <small class="chat-note" id="chat-status">
+    R.O.M.A siap mengobrol denganmu.
+  </small>
+
+</section>
+
+
+      </div>
+
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <span>R.O.M.A AI Companion</span>
+        <span>Designed with curiosity ♡</span>
+      </footer>
+
+    </main>
+
+  </div>
+
+  <script src="/js/app.js"></script>
+
+</body>
+</html>
