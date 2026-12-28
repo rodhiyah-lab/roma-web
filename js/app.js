@@ -3,8 +3,12 @@
    ROMA AI COMPANION
    APPLICATION + GEMINI CHAT
 ========================================== */
+	const SUPABASE_URL = "https://supabase.com/dashboard/project/cniwsptpyyhlaybgkypw/settings/api-keys";
+	const SUPABASE_ANON_KEY = "sb_publishable_NjnfLtYjCzAw_hWa5oIscQ_IT7J0ApY";
 
 document.addEventListener("DOMContentLoaded", () => {
+	
+
 
   // =================================
   // ELEMEN WEBSITE
@@ -126,20 +130,28 @@ document.addEventListener("DOMContentLoaded", () => {
 
     console.log("RoMa expression:", expression);
 
-    fetch(`/ekspresi?nama=${expression}`)
-      .then(response => {
-        if (!response.ok) {
-          throw new Error("Gagal mengirim perintah");
-        }
+    fetch(`${SUPABASE_URL}/rest/v1/roma_commands`, {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    "apikey": SUPABASE_ANON_KEY,
+    "Authorization": `Bearer ${SUPABASE_ANON_KEY}`,
+    "Prefer": "return=minimal"
+  },
+  body: JSON.stringify({
+    command: expression
+  })
+})
+  .then(response => {
+    if (!response.ok) {
+      throw new Error("Gagal menyimpan perintah ke Supabase");
+    }
 
-        return response.text();
-      })
-      .then(result => {
-        console.log("Respons ESP32:", result);
-      })
-      .catch(error => {
-        console.error("Komunikasi ESP32 gagal:", error);
-      });
+    console.log("Perintah berhasil dikirim:", expression);
+  })
+  .catch(error => {
+    console.error("Supabase error:", error);
+  });
   }
 
   expressionButtons.forEach((button) => {
