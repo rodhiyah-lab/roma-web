@@ -4,7 +4,7 @@
    APPLICATION + GEMINI CHAT
 ========================================== */
 	const SUPABASE_URL = "https://cniwsptpyyhlaybgkypw.supabase.co";
-	const SUPABASE_ANON_KEY = "sb_publishable_NjnfLtYjCzAw_hWa5oIscQ_IT7J0ApY";
+	const SUPABASE_ANON_KEY = "sb_publishable_Yn2bsOOsuAwo7XjRM0TDGw_4QuMYGMk"; 
 
 document.addEventListener("DOMContentLoaded", () => {
 	
